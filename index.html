@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ash & ember coffee</title>
+    <!--style.css-->
+     <link href="style.css" rel="stylesheet">
+     <!--js-->
+     <script src="main.js" defer></script>
+      <!--bootstrap css-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!--bootstrap icons-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+<!-- fonts-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!--================= HEADER / NAVBAR =================-->
+<nav class="navbar navbar-expand-lg fixed-top navbar-ember" id="mainNav">
+  <div class="container container-xl">
+    <a class="navbar-brand" href="#top">
+      <span class="brand-mark"><i class="bi bi-fire"></i></span>
+      Ash & Ember
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation" style="border-color:var(--line); color:var(--parchment);">
+      <i class="bi bi-list" style="color:wheat; font-size:1.5rem;"></i>
+    </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navContent">
+      <ul class="navbar-nav align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Coffee</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+          <button class="cart-btn" type="button" data-bs-toggle="tooltip" title="Items added this session">
+            <i class="bi bi-bag"></i> Cart <span class="cart-count" id="cartCount">0</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="grain"></div>
+  <div class="container container-xl hero-content">
+    <div class="row">
+      <div class="col-lg-8 col-xl-7">
+        <div class="eyebrow-line">
+          <span class="rule"></span>
+          <span class="eyebrow">Small-batch · Wood-fired roastery</span>
+        </div>
+        <h1>Coffee roasted <em>slow</em>, shipped <em>fresh</em>, never rushed.</h1>
+        <p class="lede">We source directly from growers in Ethiopia, Colombia, Sumatra and Kenya, then roast in batches under twelve kilos so every bag reaches you within a week of roasting — not a season.</p>
+        <div class="d-flex gap-3 flex-wrap">
+          <a href="#products" class="btn-ember">Shop the roast list</a>
+          <a href="#about" class="btn-outline-ember">Our story</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">14</div>
+            <div class="stat-label">Origins sourced</div>
+          </div>
+          <div>
+            <div class="stat-num">48hr</div>
+            <div class="stat-label">Roast to ship</div>
+          </div>
+          <div>
+            <div class="stat-num">9,600+</div>
+            <div class="stat-label">Bags roasted / yr</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span class="line"></span>SCROLL</div>
+</header>
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container container-xl">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="about-img-wrap">
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=70" alt="Roaster checking coffee beans during roasting">
+          <div class="about-badge">
+            <div class="num">Est. 2016</div>
+            <div class="cap">Roasting in small batches</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="eyebrow mb-3">Our story</div>
+        <h2>Started in a garage. Still roasted like it.</h2>
+        <p class="lede" style="color:var(--muted); max-width:52ch; margin-top:1.2rem;">
+          Ash &amp; Ember began with a secondhand drum roaster and a stubborn belief that coffee tastes better when nobody's in a hurry. A decade later the drum is bigger, but the batches are still small enough that our head roaster tastes every single one before it ships.
+        </p>
+        <ul class="about-list">
+          <li><i class="bi bi-check2"></i> Direct-trade relationships with growers, paid above fair-trade minimums</li>
+          <li><i class="bi bi-check2"></i> Roasted to order — nothing sits on a shelf longer than 10 days</li>
+          <li><i class="bi bi-check2"></i> Cupped and scored by our roastmaster before every release</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<hr class="divider-line container container-xl">
+ 
+<!-- ================= PRODUCTS (E-COMMERCE) ================= -->
+<section id="products">
+  <div class="container container-xl">
+    <div class="section-head">
+      <div class="eyebrow mb-2">The roast list</div>
+      <h2>Eight beans, eight moods.</h2>
+      <p class="sub">Every bag lists its roast level plainly — light beans stay bright and acidic, dark beans lean into body and smoke. Pick by the cup you're chasing.</p>
+    </div>
+ 
+    <div class="filter-row" id="filterRow">
+      <button class="filter-btn active" data-filter="all">All roasts</button>
+      <button class="filter-btn" data-filter="light">Light</button>
+      <button class="filter-btn" data-filter="medium">Medium</button>
+      <button class="filter-btn" data-filter="dark">Dark</button>
+    </div>
+ 
+    <div class="row g-4" id="productGrid">
+      <!-- Product cards injected via JS from data array below, static fallback markup for the first for SEO/no-JS -->
+    </div>
+  </div>
+</section>
+<hr class="divider-line container container-xl">
+ 
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="container container-xl">
+    <div class="section-head">
+      <div class="eyebrow mb-2">What we offer</div>
+      <h2>More than a bag of beans.</h2>
+      <p class="sub">From your first order to standing wholesale accounts, here's how we support how you drink coffee.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="service-card">
+          <span class="service-idx">01</span>
+          <div class="service-icon"><i class="bi bi-truck"></i></div>
+          <h5>Free shipping over $50</h5>
+          <p>Every domestic order above $50 ships free, roasted and boxed within 48 hours.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="service-card">
+          <span class="service-idx">02</span>
+          <div class="service-icon"><i class="bi bi-arrow-repeat"></i></div>
+          <h5>Subscribe &amp; save</h5>
+          <p>Set a delivery schedule from weekly to monthly and save 15% on every recurring bag.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="service-card">
+          <span class="service-idx">03</span>
+          <div class="service-icon"><i class="bi bi-sliders"></i></div>
+          <h5>Custom roast profiles</h5>
+          <p>Tell us your grinder and brew method — we'll tune the roast curve to match it.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="service-card">
+          <span class="service-idx">04</span>
+          <div class="service-icon"><i class="bi bi-shop"></i></div>
+          <h5>Wholesale &amp; cafés</h5>
+          <p>Standing accounts for cafés and offices, with volume pricing and dedicated support.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<hr class="divider-line container container-xl">
+ 
+<!-- ================= CUSTOMER REVIEWS ================= -->
+<section id="reviews">
+  <div class="container container-xl">
+    <div class="section-head text-center mx-auto" style="max-width:640px;">
+      <div class="eyebrow mb-2">Customer reviews</div>
+      <h2>What's brewing in the mailbag.</h2>
+    </div>
+ 
+    <div id="reviewCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6000">
+      <div class="carousel-inner">
+ 
+        <div class="carousel-item active">
+          <div class="review-panel">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">"The Midnight Sumatra is the first dark roast that hasn't tasted burnt to me. There's actual sweetness under the smoke."</p>
+            <div class="review-person">
+              <div class="review-avatar">R</div>
+              <div class="text-start">
+                <div class="review-name">Renata O.</div>
+                <div class="review-role">Subscriber since 2022</div>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="carousel-item">
+          <div class="review-panel">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">"Ordered on a Tuesday, roasted on a Wednesday, in my hands by Friday. You can genuinely taste the difference freshness makes."</p>
+            <div class="review-person">
+              <div class="review-avatar">D</div>
+              <div class="text-start">
+                <div class="review-name">Devon K.</div>
+                <div class="review-role">Verified buyer</div>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="carousel-item">
+          <div class="review-panel">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">"We switched our café's house blend to their custom profile and nobody has asked what changed — they just started ordering more."</p>
+            <div class="review-person">
+              <div class="review-avatar">M</div>
+              <div class="text-start">
+                <div class="review-name">Marisol T.</div>
+                <div class="review-role">Café owner, wholesale account</div>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="carousel-item">
+          <div class="review-panel">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-quote">"Highland Decaf finally solved my evening-coffee guilt. Nutty, smooth, and I genuinely couldn't tell it was decaf blind."</p>
+            <div class="review-person">
+              <div class="review-avatar">J</div>
+              <div class="text-start">
+                <div class="review-name">Jonah P.</div>
+                <div class="review-role">Subscriber since 2023</div>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+      </div>
+      <div class="carousel-indicators-custom" id="carouselDots"></div>
+    </div>
+  </div>
+</section>
+ 
+<hr class="divider-line container container-xl">
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="container container-xl">
+    <div class="section-head">
+      <div class="eyebrow mb-2">Get in touch</div>
+      <h2>Questions, wholesale, or just say hi.</h2>
+      <p class="sub">We answer every message ourselves — usually within a business day.</p>
+    </div>
+ 
+    <div class="row g-5">
+      <div class="col-lg-7">
+        <form id="contactForm" class="needs-validation" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label-ember" for="cf-name">Name</label>
+              <input type="text" class="form-control form-control-ember" id="cf-name" required>
+              <div class="invalid-feedback">Please tell us your name.</div>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label-ember" for="cf-email">Email</label>
+              <input type="email" class="form-control form-control-ember" id="cf-email" required>
+              <div class="invalid-feedback">A valid email helps us reply.</div>
+            </div>
+            <div class="col-12">
+              <label class="form-label-ember" for="cf-subject">Subject</label>
+              <input type="text" class="form-control form-control-ember" id="cf-subject" placeholder="Wholesale inquiry, order question, etc.">
+            </div>
+            <div class="col-12">
+              <label class="form-label-ember" for="cf-message">Message</label>
+              <textarea class="form-control form-control-ember" id="cf-message" rows="5" required></textarea>
+              <div class="invalid-feedback">Let us know what's on your mind.</div>
+            </div>
+          </div>
+          <button type="submit" class="btn-ember mt-4">Send message</button>
+          <p class="form-note">We reply from hello@ashandember.coffee — no newsletters unless you ask for one below.</p>
+          <div class="form-success" id="formSuccess"><i class="bi bi-check-circle me-2"></i>Message sent — we'll be in touch shortly.</div>
+        </form>
+      </div>
+ 
+      <div class="col-lg-5">
+        <div class="contact-info-item">
+          <i class="bi bi-geo-alt"></i>
+          <div>
+            <div class="lbl">Roastery &amp; tasting room</div>
+            <div class="val">214 Kiln Street, Portland, OR 97209</div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <i class="bi bi-telephone"></i>
+          <div>
+            <div class="lbl">Phone</div>
+            <div class="val">(503) 555-0148</div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <i class="bi bi-envelope"></i>
+          <div>
+            <div class="lbl">Email</div>
+            <div class="val">hello@ashandember.coffee</div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <i class="bi bi-clock"></i>
+          <div>
+            <div class="lbl">Tasting room hours</div>
+            <div class="val">Tue–Sun, 8am – 4pm</div>
+          </div>
+        </div>
+ 
+        <div class="map-block">
+          <i class="bi bi-pin-map"></i>
+          <div class="mono" style="font-size:.78rem;">214 Kiln Street · Portland, OR</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container container-xl">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <a class="navbar-brand mb-3 d-inline-flex" href="#top" style="font-size:1.3rem;">
+          <span class="brand-mark me-2"><i class="bi bi-fire"></i></span>Ash &amp; Ember
+        </a>
+        <p style="color:var(--muted); font-size:.9rem; max-width:32ch;">Small-batch coffee, roasted to order and shipped within 48 hours of leaving the drum.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="X / Twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Shop</h6>
+        <ul>
+          <li><a href="#products">All coffee</a></li>
+          <li><a href="#products">Light roasts</a></li>
+          <li><a href="#products">Dark roasts</a></li>
+          <li><a href="#services">Subscriptions</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Company</h6>
+        <ul>
+          <li><a href="#about">Our story</a></li>
+          <li><a href="#services">Wholesale</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6>Stay in the loop</h6>
+        <p style="color:var(--muted); font-size:.88rem;">One email a month — new arrivals and restocks only.</p>
+        <form id="newsletterForm">
+          <div class="newsletter-input-group">
+            <input type="email" placeholder="you@email.com" required aria-label="Email for newsletter">
+            <button type="submit"><i class="bi bi-arrow-right"></i></button>
+          </div>
+        </form>
+        <div class="mono" id="newsletterMsg" style="font-size:.76rem; color:var(--gold); margin-top:.6rem; display:none;">Subscribed — welcome aboard.</div>
+      </div>
+    </div>
+ 
+    <div class="footer-bottom">
+      <span>© 2026 Ash &amp; Ember Roasters. All rights reserved.</span>
+      <span>Roasted in Portland, OR</span>
+    </div>
+  </div>
+</footer>
+ 
+<div class="cart-toast" id="cartToast"><i class="bi bi-check-circle"></i><span id="cartToastText">Added to cart</span></div>
+ 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
